@@ -1,4 +1,5 @@
 Welcome to the DespoticPandaSnot wiki!
+Do Pointed cats snap?
 
 Idea for XP and levels
 Win = 3 x level
@@ -7,7 +8,7 @@ level 1 <10
 Level 2 <20
 Level 3 <40
 
-Characters for level 2 and 4 needed. We'll go with the Pythonic ones, I don't understand Pokemon and it's probably copyright to use their names
+Characters for level4 needed. We'll go with the Pythonic ones, I don't understand Pokemon and their names are probably subject to copyright
 
 Need to add Exit as 0) if we decide not to fight
 probably needs buffing but
